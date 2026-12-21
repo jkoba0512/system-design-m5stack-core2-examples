@@ -1,5 +1,11 @@
-# M5Stack Core2
+# Core2 device examples / Core2 の動作例
 
-Each example is a separate PlatformIO project.
+Jun Kobayashi
 
-各サンプルは独立した PlatformIO プロジェクトとして配置します。
+## English
+
+[01-display](01-display/README.md) — Check that the Core2 displays a red circle and a blue square in turn. No external sensor is needed.
+
+## 日本語
+
+[01-display](01-display/README.md) — Core2の画面で赤い円と青い正方形が交互に表示されることを確認します。外付けセンサーは不要です。
