@@ -4,7 +4,12 @@ Jun Kobayashi
 
 ## English
 
-Download **Code → Download ZIP** and extract the archive, or clone this repository. In VS Code with PlatformIO IDE, open just the example folder containing `platformio.ini`. Follow its README. A successful build does not confirm physical operation.
+1. Select **Code → Download ZIP** and extract the ZIP. Locate the folder that directly contains both `iot` and `m5stack`. If two folders have the same name, use the inner one.
+2. Rename that folder `m5stack-examples` and move it into `system-design-work`. Keep the original code unchanged.
+3. **Session 5** — Open `system-design-work/m5stack-examples/iot/01-display` in VS Code with PlatformIO IDE. Run the example without editing it.
+4. **Session 7** — Copy the entire `m5stack/07-m5stack` folder from `m5stack-examples` into `system-design-work`. Rename the copy `session-07-m5stack`. Open and edit only this copy.
+
+For your own project, copy the entire example folder containing `platformio.ini` before making changes. Check the result on the device.
 
 ### Class exercises
 
@@ -33,7 +38,12 @@ Choose examples that fit your project. For motors, read the wiring and power ins
 
 ## 日本語
 
-**Code → Download ZIP** でダウンロードして展開するか、Gitでクローンします。PlatformIO IDEを導入したVS Codeで、使う例の `platformio.ini` があるフォルダだけを開きます。各READMEの手順に沿って、ビルド後は実機でも動作を確認してください。
+1. **Code → Download ZIP** でダウンロードし、ZIPを展開します。`iot` と `m5stack` が直下にあるフォルダを探します。同名のフォルダが二重になっている場合は内側を選びます。
+2. そのフォルダを `m5stack-examples` に改名し、`system-design-work` の中に移動します。原本のコードは変更せずに残します。
+3. **第5回** — PlatformIO IDEを導入したVS Codeで `system-design-work/m5stack-examples/iot/01-display` を開き、編集せずに実行します。
+4. **第7回** — `m5stack-examples` 内の `m5stack/07-m5stack` フォルダ全体を `system-design-work` にコピーします。コピー先の名前を `session-07-m5stack` に変え、コピーだけを開いて編集します。
+
+自分のプロジェクトで変更を加える場合も、`platformio.ini` のあるフォルダごとコピーしてから作業します。動作は実機で確認してください。
 
 ### 全員が取り組む課題
 

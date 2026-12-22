@@ -6,7 +6,7 @@ Jun Kobayashi
 
 Try this before Session 6. Use only the Core2, with the ENV sensor disconnected.
 
-1. Install PlatformIO IDE in VS Code. Open the `iot/01-display` folder. Check that you can see `platformio.ini` at the top level.
+1. Install PlatformIO IDE in VS Code. Open the `system-design-work/m5stack-examples/iot/01-display` folder. Check that you can see `platformio.ini` at the top level.
 2. Connect the Core2 using a USB-C data cable. In PlatformIO, open **Project Tasks → General** under the board environment. Select **Build**, wait for it to finish, then select **Upload**. The first build downloads tools and can take over 10 minutes.
 3. Watch the Core2 for several seconds. A **red circle** and a **blue square** should alternate every second on a black screen.
 
@@ -18,7 +18,7 @@ In [src/main.cpp](src/main.cpp), `intervalMs` sets the time between changes. A v
 
 第6回の開始前までに試してください。ENVセンサーは接続せず、Core2だけを使います。
 
-1. VS CodeにPlatformIO IDEをインストールし、`iot/01-display` フォルダを開きます。エクスプローラーの最上位に `platformio.ini` があることを確認します。
+1. VS CodeにPlatformIO IDEをインストールし、`system-design-work/m5stack-examples/iot/01-display` フォルダを開きます。エクスプローラーの最上位に `platformio.ini` があることを確認します。
 2. データ通信対応のUSB-CケーブルでCore2を接続します。PlatformIOの **Project Tasks** でボード名を展開し、**General** の **Build** を実行します。完了したら **Upload** を実行します。初回はツールのダウンロードに10分以上かかることがあります。
 3. Core2の画面を数秒間見ます。黒い背景に**赤い円**と**青い正方形**が1秒ごとに交互に表示されれば成功です。
 
