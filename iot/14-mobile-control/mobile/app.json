@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Core2 Display",
+    "slug": "core2-display",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "Connect to your Core2 on the same network."
+      }
+    }
+  }
+}
